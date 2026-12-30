@@ -1,7 +1,7 @@
 ### Android Developer 
 
 - Kotlin based
-- Sometimes learning a backend in Java/Kotlin
-- Now learning KMP & Flutter
+- Backend in Java/Kotlin
+- KMP & Flutter
 
-- Next Step - AI Engineer
+- Next Step - AI Software Engineer
